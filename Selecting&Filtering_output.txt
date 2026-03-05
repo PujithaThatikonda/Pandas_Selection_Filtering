@@ -1,0 +1,96 @@
+PS C:\Users\pujitha\AppData\Local\Programs\Microsoft VS Code> & C:\Users\pujitha\AppData\Local\Microsoft\WindowsApps\python3.13.exe c:/Users/pujitha/OneDrive/Desktop/Python/Selecting_Filtering.py
+
+>>>>Created DataFrame:
+
+   EmployeeID      Name   Department  Salary  Performance Score  Years of Service
+0         201     Sarah  Engineering   85000                  4                 5
+1         202   Michael        Sales   62000                  3                 3
+2         203  Jennifer    Marketing   71000                  5                 7
+3         204     David  Engineering   92000                  5                 8
+4         205      Lisa           HR   58000                  4                 4
+5         206     James        Sales   68000                  4                 6
+6         207      Emma  Engineering   78000                  3                 2
+7         208    Robert    Marketing   75000                  4                 5
+8         209    Sophia        Sales   65000                  5                 4
+9         210   William           HR   60000                  3                 3
+
+>>>>>Select and display only the 'Name', 'Department', and 'Salary' columns
+       Name   Department  Salary
+0     Sarah  Engineering   85000
+1   Michael        Sales   62000
+2  Jennifer    Marketing   71000
+3     David  Engineering   92000
+4      Lisa           HR   58000
+5     James        Sales   68000
+6      Emma  Engineering   78000
+7    Robert    Marketing   75000
+8    Sophia        Sales   65000
+9   William           HR   60000
+
+>>>>>>>>Use iloc to display the employee at row position 5
+   EmployeeID  Name Department  Salary  Performance Score  Years of Service
+4         205  Lisa         HR   58000                  4                 4
+
+
+>>>>>>>>>Use loc to display the employee with EmployeeID 208
+   EmployeeID    Name Department  Salary  Performance Score  Years of Service
+7         208  Robert  Marketing   75000                  4                 5
+
+
+>>>>>>>>>Filter and display all employees from the 'Engineering' department
+
+   EmployeeID   Name   Department  Salary  Performance Score  Years of Service
+0         201  Sarah  Engineering   85000                  4                 5
+3         204  David  Engineering   92000                  5                 8
+6         207   Emma  Engineering   78000                  3                 2
+
+
+>>>>>>>>>Filter and display all employees with Salary greater than 70000
+   EmployeeID      Name   Department  Salary  Performance Score  Years of Service
+0         201     Sarah  Engineering   85000                  4                 5
+2         203  Jennifer    Marketing   71000                  5                 7
+3         204     David  Engineering   92000                  5                 8
+6         207      Emma  Engineering   78000                  3                 2
+7         208    Robert    Marketing   75000                  4                 5
+
+
+>>>>>>>>>>>Filter and display employees from 'Sales' department with Performance Score >= 4
+   EmployeeID    Name Department  Salary  Performance Score  Years of Service
+5         206   James      Sales   68000                  4                 6
+8         209  Sophia      Sales   65000                  5                 4
+
+
+>>>>>>>>>>sorted data frame
+[   EmployeeID      Name   Department  Salary  Performance Score  Years of Service
+3         204     David  Engineering   92000                  5                 8
+0         201     Sarah  Engineering   85000                  4                 5
+6         207      Emma  Engineering   78000                  3                 2
+7         208    Robert    Marketing   75000                  4                 5
+2         203  Jennifer    Marketing   71000                  5                 7
+5         206     James        Sales   68000                  4                 6
+8         209    Sophia        Sales   65000                  5                 4
+1         202   Michael        Sales   62000                  3                 3
+9         210   William           HR   60000                  3                 3
+4         205      Lisa           HR   58000                  4                 4]
+
+
+>>>>>>>>Sort the entire DataFrame by Salary in descending order and display the top 3 highest-paid employees
+   EmployeeID   Name   Department  Salary  Performance Score  Years of Service
+3         204  David  Engineering   92000                  5                 8
+0         201  Sarah  Engineering   85000                  4                 5
+6         207   Emma  Engineering   78000                  3                 2
+
+
+
+>>>>>>>>>>Sort by Department (ascending) and then by Salary (descending) within each department
+   EmployeeID      Name   Department  Salary  Performance Score  Years of Service
+3         204     David  Engineering   92000                  5                 8
+0         201     Sarah  Engineering   85000                  4                 5
+6         207      Emma  Engineering   78000                  3                 2
+9         210   William           HR   60000                  3                 3
+4         205      Lisa           HR   58000                  4                 4
+7         208    Robert    Marketing   75000                  4                 5
+2         203  Jennifer    Marketing   71000                  5                 7
+5         206     James        Sales   68000                  4                 6
+8         209    Sophia        Sales   65000                  5                 4
+1         202   Michael        Sales   62000                  3                 3
